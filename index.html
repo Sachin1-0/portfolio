@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title & SEO Metadata -->
+    <title>Sachin A | AI & ML Engineer & Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Sachin A, a passionate AI/ML Engineer and Full Stack Developer. Discover intelligent applications, deep learning, web platforms, and certifications.">
+    <meta name="keywords" content="Sachin A, AI Engineer, Machine Learning, Full Stack Developer, Deep Learning, Portfolio, B.Tech IT">
+    <meta name="author" content="Sachin A">
+    
+    <!-- FontAwesome & Google Fonts Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+    <!-- Ambient Glowing Background Blobs -->
+    <div class="ambient-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Sticky Transparent Navbar -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="nav-logo translate-node" data-en="Sachin A" data-ja="サチン A">Sachin A</a>
+        
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-links-wrapper" id="nav-menu">
+            <ul class="nav-links">
+                <li class="nav-item active"><a href="#home" class="translate-node" data-en="Home" data-ja="ホーム">Home</a></li>
+                <li class="nav-item"><a href="#about" class="translate-node" data-en="About" data-ja="私について">About</a></li>
+                <li class="nav-item"><a href="#education" class="translate-node" data-en="Education" data-ja="学歴">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="translate-node" data-en="Skills" data-ja="スキル">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="translate-node" data-en="Projects" data-ja="プロジェクト">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="translate-node" data-en="Certifications" data-ja="資格と実績">Certifications & Achievements</a></li>
+                <li class="nav-item"><a href="#contact" class="translate-node" data-en="Contact" data-ja="連絡先">Contact</a></li>
+            </ul>
+
+            <!-- Bilingual Toggler Toggle Button -->
+            <button class="lang-toggle" id="lang-toggle" aria-label="Switch Language">
+                <i class="fa-solid fa-globe"></i>
+                <span id="lang-label">日本語</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       Hero Section
+       ========================================== -->
+    <section class="hero">
+        <div class="container hero-grid">
+            
+            <!-- Left: Hero Text & Social Handles -->
+            <div class="hero-content reveal">
+                <span class="hero-intro translate-node" data-en="Hello, I’m" data-ja="こんにちは、私は">Hello, I’m</span>
+                <h1 class="hero-name translate-node" data-en="Sachin A" data-ja="サチン A">Sachin A</h1>
+                
+                <!-- Role Animation Banner -->
+                <div class="role-container">
+                    <div class="role-scroll">
+                        <span class="translate-node" data-en="AI & ML Engineer" data-ja="AI・機械学習エンジニア">AI & ML Engineer</span>
+                        <span class="translate-node" data-en="Full Stack Developer" data-ja="フルスタックデベロッパー">Full Stack Developer</span>
+                        <span class="translate-node" data-en="Tech Explorer" data-ja="テック・エクスプローラー">Tech Explorer</span>
+                        <span class="translate-node" data-en="Transforming Ideas into Intelligent Solutions" data-ja="アイデアを知的な解決策に変換する">Transforming Ideas into Intelligent Solutions</span>
+                    </div>
+                </div>
+
+                <p class="hero-tagline translate-node text-reveal" 
+                   data-en="A developer driven by curiosity — passionate about coding, constantly learning, and turning ideas into impactful projects." 
+                   data-ja="好奇心に突き動かされる開発者 — コーディングに情熱を注ぎ、常に学び、アイデアを影響力のあるプロジェクトに変える。">
+                    A developer driven by curiosity — passionate about coding, constantly learning, and turning ideas into impactful projects.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary translate-node" data-en="View Projects" data-ja="プロジェクトを見る">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary translate-node" data-en="Contact Me" data-ja="お問い合わせ">Contact Me</a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://github.com/Sachin1-0" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sachinarulan10/" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:sachinarulan10@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Right: Interactive Canvas + Avatar Profile -->
+            <div class="hero-visual-area">
+                <canvas id="neuralCanvas" class="canvas-neural"></canvas>
+                
+                <!-- Ambient glowing backdrop detail -->
+                <div class="hero-image-glow"></div>
+                
+                <div class="profile-frame-wrapper">
+                    <!-- Dashed rotating halo ring overlay -->
+                    <div class="profile-card-halo"></div>
+                    
+                    <div class="profile-frame">
+                        <img src="assets/photo.png" alt="Sachin A Profile Portrait">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+       About Section
+       ========================================== -->
+    <section id="about" class="about">
+        <!-- Floating blurred gradients in background -->
+        <div class="about-bg-glow-1"></div>
+        <div class="about-bg-glow-2"></div>
+
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="About Me" data-ja="私について">About Me</h2>
+            </div>
+            
+            <div class="about-grid">
+                
+                <!-- Left Side: Clean Typography Narrative & 2x2 Features Grid -->
+                <div class="about-narrative reveal">
+                    <div class="about-intro-text">
+                        <p class="translate-node" 
+                           data-en="I’m Sachin A, an Information Technology student at <span class='keyword-highlight'>M. Kumarasamy College of Engineering</span>, passionate about software development, AI-powered applications, and building impactful digital solutions. Driven by curiosity and continuous learning, I enjoy exploring new technologies, solving real-world problems, and creating projects that challenge me to grow as a developer and innovator." 
+                           data-ja="私はサチン Aです。<span class='keyword-highlight'>M. Kumarasamy College of Engineering</span>で情報技術（IT）を専攻する学生であり、ソフトウェア開発、AI駆動型アプリケーション、そして社会的影響力のあるデジタルソリューションの構築に情熱を注いでいます。好奇心と絶え間ない学習に突き動かされ、新しい技術を探求し、実世界の問題を解決し、開発者およびイノベーターとして成長できるような挑戦的なプロジェクトを創出することを楽しんでいます。">
+                            I’m Sachin A, an Information Technology student at <span class="keyword-highlight">M. Kumarasamy College of Engineering</span>, passionate about software development, AI-powered applications, and building impactful digital solutions. Driven by curiosity and continuous learning, I enjoy exploring new technologies, solving real-world problems, and creating projects that challenge me to grow as a developer and innovator.
+                        </p>
+                    </div>
+
+                    <!-- 2x2 Premium Focus Cards Layout -->
+                    <div class="attributes-grid">
+                        <!-- Card 1: AI -->
+                        <div class="attr-card glass-card">
+                            <div class="attr-card-bg-glow"></div>
+                            <div class="attr-header">
+                                <i class="fa-solid fa-brain attr-icon"></i>
+                                <span class="translate-node" data-en="Artificial Intelligence" data-ja="人工知能 (AI)">Artificial Intelligence</span>
+                            </div>
+                            <p class="attr-desc translate-node" data-en="AI models & intelligent systems" data-ja="AIモデルと知能システム">AI models & intelligent systems</p>
+                        </div>
+                        
+                        <!-- Card 2: ML -->
+                        <div class="attr-card glass-card">
+                            <div class="attr-card-bg-glow"></div>
+                            <div class="attr-header">
+                                <i class="fa-solid fa-code-branch attr-icon"></i>
+                                <span class="translate-node" data-en="Machine Learning" data-ja="機械学習 (ML)">Machine Learning</span>
+                            </div>
+                            <p class="attr-desc translate-node" data-en="Algorithms & predictive systems" data-ja="アルゴリズムと予測システム">Algorithms & predictive systems</p>
+                        </div>
+                        
+                        <!-- Card 3: Problem Solver -->
+                        <div class="attr-card glass-card">
+                            <div class="attr-card-bg-glow"></div>
+                            <div class="attr-header">
+                                <i class="fa-solid fa-lightbulb attr-icon"></i>
+                                <span class="translate-node" data-en="Problem Solver" data-ja="問題解決能力">Problem Solver</span>
+                            </div>
+                            <p class="attr-desc translate-node" data-en="Structured thinking & algorithms" data-ja="構造的思考とアルゴリズム">Structured thinking & algorithms</p>
+                        </div>
+                        
+                        <!-- Card 4: Innovation Driven -->
+                        <div class="attr-card glass-card">
+                            <div class="attr-card-bg-glow"></div>
+                            <div class="attr-header">
+                                <i class="fa-solid fa-bolt attr-icon"></i>
+                                <span class="translate-node" data-en="Innovation Driven" data-ja="イノベーション重視">Innovation Driven</span>
+                            </div>
+                            <p class="attr-desc translate-node" data-en="Building impactful applications" data-ja="社会的影響力のあるアプリ構築">Building impactful applications</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: 3 Premium Stat/Info Cards & Actions -->
+                <div class="about-cards-col reveal">
+                    
+                    <!-- Stat Card 1: CGPA -->
+                    <div class="about-stat-card glass-card">
+                        <div class="about-stat-card-glow"></div>
+                        <div class="about-stat-icon-wrapper"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="about-stat-content">
+                            <h3 class="translate-node" data-en="CGPA" data-ja="評定平均 (CGPA)">CGPA</h3>
+                            <p class="about-stat-value">8.09 / 10</p>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 2: Projects -->
+                    <div class="about-stat-card glass-card">
+                        <div class="about-stat-card-glow"></div>
+                        <div class="about-stat-icon-wrapper"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="about-stat-content">
+                            <h3 class="translate-node" data-en="Projects" data-ja="プロジェクト実績">Projects</h3>
+                            <p class="about-stat-value translate-node" data-en="5+ Projects" data-ja="5件以上の実用プロジェクト">5+ Projects</p>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 3: Certificates -->
+                    <div class="about-stat-card glass-card">
+                        <div class="about-stat-card-glow"></div>
+                        <div class="about-stat-icon-wrapper"><i class="fa-solid fa-award"></i></div>
+                        <div class="about-stat-content">
+                            <h3 class="translate-node" data-en="Certifications" data-ja="技術認定資格">Certifications</h3>
+                            <p class="about-stat-value translate-node" data-en="5+ Certifications" data-ja="5件以上の認定資格">5+ Certifications</p>
+                        </div>
+                    </div>
+
+                    <!-- Modern Premium Actions: Resume Buttons -->
+                    <div class="about-action-area">
+                        <a href="Resume.pdf" target="_blank" class="btn btn-primary about-resume-btn view-resume-trigger">
+                            <i class="fa-solid fa-eye"></i>
+                            <span class="translate-node" data-en="View Resume" data-ja="履歴書を表示">View Resume</span>
+                        </a>
+                        <a href="Resume.pdf" download="Sachin_A_Resume.pdf" class="btn btn-secondary about-resume-btn download-resume-trigger">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span class="translate-node" data-en="Download Resume" data-ja="履歴書をダウンロード">Download Resume</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Education Section (Vertical Timeline)
+       ========================================== -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="Education" data-ja="学歴">Education</h2>
+            </div>
+            
+            <div class="timeline-container">
+                
+                <!-- Timeline item 1: B.Tech -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">2023 – 2027</span>
+                        <h3 class="timeline-title translate-node" data-en="B.Tech Information Technology" data-ja="情報技術（IT）工学士 (B.Tech)">B.Tech Information Technology</h3>
+                        <p class="timeline-subtitle translate-node" data-en="M. Kumarasamy College of Engineering" data-ja="M. Kumarasamy College of Engineering（クマラスワミ工科大学）">M. Kumarasamy College of Engineering</p>
+                        <span class="timeline-grade translate-node" data-en="CGPA: 8.09 / 10" data-ja="評定平均 (CGPA): 8.09 / 10">CGPA: 8.09 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Timeline item 2: HSC -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">2021 – 2023</span>
+                        <h3 class="timeline-title translate-node" data-en="HSC (High School)" data-ja="高等中等教育 (HSC - 高校)">HSC (High School)</h3>
+                        <p class="timeline-subtitle translate-node" data-en="Bharani Vidhyalaya Senior Secondary School" data-ja="バラニ・ヴィディヤラヤ・シニア・セカンダリー・スクール">Bharani Vidhyalaya Senior Secondary School</p>
+                        <span class="timeline-grade translate-node" data-en="Grade: 80%" data-ja="成績: 80%">Grade: 80%</span>
+                    </div>
+                </div>
+
+                <!-- Timeline item 3: SSLC -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">2020 – 2021</span>
+                        <h3 class="timeline-title translate-node" data-en="SSLC (Secondary School)" data-ja="中等教育 (SSLC - 中学)">SSLC (Secondary School)</h3>
+                        <p class="timeline-subtitle translate-node" data-en="Bharani Vidhyalaya Senior Secondary School" data-ja="バラニ・ヴィディヤラヤ・シニア・セカンダリー・スクール">Bharani Vidhyalaya Senior Secondary School</p>
+                        <span class="timeline-grade translate-node" data-en="Grade: 80%" data-ja="成績: 80%">Grade: 80%</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Skills Section (Floating Interactive Ecosystem)
+       ========================================== -->
+    <section id="skills" class="skills">
+        <!-- Ambient glowing backdrop detail -->
+        <div class="skills-bg-glow"></div>
+        
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="Skills & Technologies" data-ja="スキルと技術スタック">Skills & Technologies</h2>
+                <p class="section-subtitle translate-node" 
+                   data-en="Technologies and tools I use to build intelligent and impactful digital solutions." 
+                   data-ja="知能的かつ社会的インパクトのあるデジタルソリューションを構築するための技術とツール。">
+                    Technologies and tools I use to build intelligent and impactful digital solutions.
+                </p>
+                <div class="header-accent-line"></div>
+            </div>
+
+            <!-- Futuristic Interactive Category Selector -->
+            <div class="skills-filter-panel reveal">
+                <button class="skills-filter-btn active" data-filter="all">
+                    <i class="fa-solid fa-cubes"></i>
+                    <span class="translate-node" data-en="All Technologies" data-ja="すべての技術">All Technologies</span>
+                </button>
+                <button class="skills-filter-btn" data-filter="lang">
+                    <i class="fa-solid fa-code"></i>
+                    <span class="translate-node" data-en="Languages" data-ja="開発言語">Languages</span>
+                </button>
+                <button class="skills-filter-btn" data-filter="web">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span class="translate-node" data-en="Web & Frontend" data-ja="Web & フロントエンド">Web & Frontend</span>
+                </button>
+                <button class="skills-filter-btn" data-filter="tech">
+                    <i class="fa-solid fa-brain"></i>
+                    <span class="translate-node" data-en="Tools & AI" data-ja="ツール & AI技術">Tools & AI</span>
+                </button>
+            </div>
+            
+            <div class="skills-floating-ecosystem">
+                
+                <!-- Programming Languages Category -->
+                
+                <!-- Python -->
+                <div class="floating-skill-card size-lg category-lang reveal" style="--float-delay: 0s; --float-duration: 7s; --drift-x: 18px; --drift-y: 12px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-python"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-level translate-node" data-en="Core Language" data-ja="主要開発言語">Core Language</span>
+                    </div>
+                </div>
+                
+                <!-- Java -->
+                <div class="floating-skill-card size-md category-lang reveal" style="--float-delay: 0.5s; --float-duration: 8.5s; --drift-x: -12px; --drift-y: 15px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-java"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">Java</span>
+                        <span class="skill-level translate-node" data-en="OOP & Backend" data-ja="オブジェクト指向・システム開発">OOP & Backend</span>
+                    </div>
+                </div>
+                
+                <!-- JavaScript -->
+                <div class="floating-skill-card size-md category-lang reveal" style="--float-delay: 1.2s; --float-duration: 9s; --drift-x: 15px; --drift-y: -10px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-js"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-level translate-node" data-en="Interactivity" data-ja="インタラクティブ開発">Interactivity</span>
+                    </div>
+                </div>
+                
+                <!-- PHP -->
+                <div class="floating-skill-card size-sm category-lang reveal" style="--float-delay: 2.1s; --float-duration: 10s; --drift-x: -10px; --drift-y: -14px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-php"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-level translate-node" data-en="Web Backend" data-ja="Webバックエンド">Web Backend</span>
+                    </div>
+                </div>
+
+                <!-- Frontend & Web Category -->
+
+                <!-- HTML -->
+                <div class="floating-skill-card size-sm category-web reveal" style="--float-delay: 1.6s; --float-duration: 9.5s; --drift-x: -8px; --drift-y: -12px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-html5"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-level translate-node" data-en="Markup & Layout" data-ja="マークアップ構造">Markup & Layout</span>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="floating-skill-card size-sm category-web reveal" style="--float-delay: 2.4s; --float-duration: 10.5s; --drift-x: 10px; --drift-y: 12px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-css3-alt"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-level translate-node" data-en="Design & Style" data-ja="スタイル・アニメーション">Design & Style</span>
+                    </div>
+                </div>
+
+                <!-- Flask -->
+                <div class="floating-skill-card size-md category-web reveal" style="--float-delay: 0.9s; --float-duration: 8.2s; --drift-x: 14px; --drift-y: -12px;">
+                    <div class="skill-icon-wrap"><i class="fa-solid fa-pepper-hot"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">Flask</span>
+                        <span class="skill-level translate-node" data-en="Micro-Framework" data-ja="Pythonマイクロフレームワーク">Micro-Framework</span>
+                    </div>
+                </div>
+
+                <!-- MERN Stack -->
+                <div class="floating-skill-card size-lg category-web reveal" style="--float-delay: 0.3s; --float-duration: 7.5s; --drift-x: -15px; --drift-y: 14px;">
+                    <div class="skill-icon-wrap"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">MERN Stack</span>
+                        <span class="skill-level translate-node" data-en="Full Stack Web" data-ja="MERNフルスタックWeb">MERN Full Stack</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Technologies Category -->
+
+                <!-- Git -->
+                <div class="floating-skill-card size-md category-tech reveal" style="--float-delay: 1.8s; --float-duration: 9.2s; --drift-x: 12px; --drift-y: -12px;">
+                    <div class="skill-icon-wrap"><i class="fa-brands fa-git-alt"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">Git</span>
+                        <span class="skill-level translate-node" data-en="Version Control" data-ja="バージョン管理システム">Version Control</span>
+                    </div>
+                </div>
+
+                <!-- MySQL -->
+                <div class="floating-skill-card size-md category-tech reveal" style="--float-delay: 1.3s; --float-duration: 8.8s; --drift-x: -14px; --drift-y: -15px;">
+                    <div class="skill-icon-wrap"><i class="fa-solid fa-database"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">MySQL</span>
+                        <span class="skill-level translate-node" data-en="Relational DB" data-ja="関係型データベース">Relational DB</span>
+                    </div>
+                </div>
+
+                <!-- Agentic AI -->
+                <div class="floating-skill-card size-lg category-tech reveal" style="--float-delay: 0.7s; --float-duration: 6.5s; --drift-x: 20px; --drift-y: 16px;">
+                    <div class="skill-icon-wrap"><i class="fa-solid fa-brain"></i></div>
+                    <div class="skill-info">
+                        <span class="skill-name">Agentic AI</span>
+                        <span class="skill-level translate-node" data-en="AI Agents & Workflows" data-ja="自律型AIエージェント開発">AI Agents & Workflows</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Projects Section (Premium Horizontal Carousel)
+       ========================================== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="Featured Projects" data-ja="プロジェクト実績">Featured Projects</h2>
+            </div>
+            
+            <div class="projects-wrapper reveal">
+                <div class="projects-carousel" id="projectsCarousel">
+                    
+                    <!-- Project 1: Emotion Detection -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner">
+                            <img src="assets/project_emotion.png" alt="Emotion Detection Banner">
+                            <div class="project-banner-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title translate-node" data-en="Emotion Detection with DL" data-ja="深層学習による表情感情認識">Emotion Detection with DL</h3>
+                            <p class="project-desc translate-node" 
+                               data-en="Deep learning application for real-time facial emotion recognition using computer vision and neural network models."
+                               data-ja="コンピュータビジョンとニューラルネットワークモデルを使用した、リアルタイムの表情感情認識用ディープラーニングアプリケーション。">
+                                Deep learning application for real-time facial emotion recognition using computer vision and neural network models.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Keras / OpenCV</span>
+                                <span class="project-tag">Deep Learning</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sachin1-0/Emotion-Detection-with-Deep-Learning.git" target="_blank" class="project-btn project-btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Expense Tracker -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner">
+                            <img src="assets/project_expense.png" alt="Expense Tracker Banner">
+                            <div class="project-banner-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title translate-node" data-en="Expense Tracker" data-ja="経費マネージャー">Expense Tracker</h3>
+                            <p class="project-desc translate-node" 
+                               data-en="Full-stack expense tracking application built with Spring Boot, JWT authentication, REST APIs, and MySQL."
+                               data-ja="Spring Boot、JWTセキュア認証、REST API、およびMySQLデータベースで構築されたフルスタックの経費管理アプリケーション。">
+                                Full-stack expense tracking application built with Spring Boot, JWT authentication, REST APIs, and MySQL.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Spring Boot</span>
+                                <span class="project-tag">JWT Security</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Vercel</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sachin1-0/Expense_Tracker_Springboot.git" target="_blank" class="project-btn project-btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://expense-tracker-springboot.vercel.app" target="_blank" class="project-btn project-btn-accent">
+                                    <i class="fa-solid fa-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: AutoQuizzer -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner">
+                            <img src="assets/project_quizzer.png" alt="AutoQuizzer Banner">
+                            <div class="project-banner-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title translate-node" data-en="AutoQuizzer" data-ja="AutoQuizzerクイズ生成器">AutoQuizzer</h3>
+                            <p class="project-desc translate-node" 
+                               data-en="AI-powered quiz generation platform designed for educators with PDF export, draft saving, and score tracking."
+                               data-ja="教育者向けに設計された、PDFエクスポート、下書き保存、およびリアルタイムスコア追跡機能を備えたAI駆動のクイズ作成・管理プラットフォーム。">
+                                AI-powered quiz generation platform designed for educators with PDF export, draft saving, and score tracking.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Agentic AI</span>
+                                <span class="project-tag">Flask</span>
+                                <span class="project-tag">MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sachin1-0/Auto_quizzer.git" target="_blank" class="project-btn project-btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Task Scheduler -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner">
+                            <img src="assets/project_scheduler.png" alt="Task Scheduler Banner">
+                            <div class="project-banner-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title translate-node" data-en="Task Scheduler" data-ja="タスクスケジューラ">Task Scheduler</h3>
+                            <p class="project-desc translate-node" 
+                               data-en="Task scheduling web application supporting recurring tasks, dashboards, and productivity management."
+                               data-ja="繰り返しタスクの自動設定、生産性ダッシュボード、およびタイムマネジメントをサポートするタスクスケジューリングWebアプリケーション。">
+                                Task scheduling web application supporting recurring tasks, dashboards, and productivity management.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Flask</span>
+                                <span class="project-tag">HTML5 / CSS3</span>
+                                <span class="project-tag">Render</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sachin1-0/Task_Scheduler_Flask.git" target="_blank" class="project-btn project-btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://task-scheduler-flask.onrender.com" target="_blank" class="project-btn project-btn-accent">
+                                    <i class="fa-solid fa-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Hostel Management -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner">
+                            <img src="assets/project_hostel.png" alt="Hostel Management Banner">
+                            <div class="project-banner-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title translate-node" data-en="Hostel Management System" data-ja="学生寮運営管理システム">Hostel Management System</h3>
+                            <p class="project-desc translate-node" 
+                               data-en="Comprehensive management system for handling hostel student operations efficiently."
+                               data-ja="学生寮の入退室、生徒データ、および日常運営業務を包括的かつ効率的にデジタル処理するためのデータベース管理システム。">
+                                Comprehensive management system for handling hostel student operations efficiently.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Java</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Full-Stack</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Sachin1-0/Hostel_Management_System.git" target="_blank" class="project-btn project-btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Custom visual drag indicator tracking bar -->
+                <div class="scroll-tracker-container">
+                    <div class="scroll-tracker-bar" id="scrollTracker"></div>
+                </div>
+
+                <div class="slide-hint">
+                    <i class="fa-solid fa-arrow-right-left"></i>
+                    <span class="translate-node" data-en="Drag or swipe to explore projects" data-ja="ドラッグまたはスワイプでプロジェクトを表示">Drag or swipe to explore projects</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Certifications & Achievements Section
+       ========================================== -->
+    <!-- ==========================================
+       Certifications & Achievements Section (Horizontal Showcase)
+       ========================================== -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="Certifications & Achievements" data-ja="資格と受賞実績">Certifications & Achievements</h2>
+            </div>
+            
+            <!-- Redesigned Premium Horizontal Cards Slider Showcase -->
+            <div class="certs-carousel-wrapper reveal">
+                <!-- Ambient blurred gradient background details -->
+                <div class="certs-bg-glow-1"></div>
+                <div class="certs-bg-glow-2"></div>
+                
+                <div class="certs-carousel" id="certsCarousel">
+                    
+                    <!-- Card 1: JLPT N4 -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="JLPT N4" data-ja="日本語能力試験 N4">JLPT N4</h3>
+                            <p class="cert-carousel-provider translate-node" data-en="Japan Foundation" data-ja="国際交流基金 / JEES">Japan Foundation</p>
+                        </div>
+                        <a href="Certificates/Japanese-N4.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Certificate" data-ja="証明書を表示">View Certificate</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 2: IoT -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="Internet of Things" data-ja="モノのインターネット (IoT)">Internet of Things</h3>
+                            <p class="cert-carousel-provider">NPTEL</p>
+                        </div>
+                        <a href="Certificates/IoT.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Certificate" data-ja="証明書を表示">View Certificate</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 3: Cloud Computing -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="Cloud Computing" data-ja="クラウドコンピューティング">Cloud Computing</h3>
+                            <p class="cert-carousel-provider">NPTEL</p>
+                        </div>
+                        <a href="Certificates/Cloud Computing.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Certificate" data-ja="証明書を表示">View Certificate</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 4: HCI -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-desktop"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="Human Computer Interaction" data-ja="人機相互作用 (HCI)">Human Computer Interaction</h3>
+                            <p class="cert-carousel-provider">NPTEL</p>
+                        </div>
+                        <a href="Certificates/Human computer interaction.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Certificate" data-ja="証明書を表示">View Certificate</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 5: Hedera -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="Hedera Blockchain" data-ja="Hederaハッシュグラフ">Hedera Blockchain</h3>
+                            <p class="cert-carousel-provider">Hedera</p>
+                        </div>
+                        <a href="Certificates/hedera.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Certificate" data-ja="証明書を表示">View Certificate</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 6: IEEE Conference -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="IEEE Conference — AutoQuizzer" data-ja="IEEE国際会議発表 — AutoQuizzer">IEEE Conference — AutoQuizzer</h3>
+                            <p class="cert-carousel-provider">IEEE</p>
+                        </div>
+                        <a href="Certificates/IEEE conf_Autoquizzer.jpeg" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Achievement" data-ja="実績を表示">View Achievement</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                    <!-- Card 7: Marketing -->
+                    <div class="cert-carousel-card glass-card">
+                        <div class="cert-carousel-card-bg-glow"></div>
+                        <div class="cert-carousel-icon-container">
+                            <div class="cert-carousel-icon-glow"></div>
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="cert-carousel-info">
+                            <span class="cert-carousel-badge">2025</span>
+                            <h3 class="cert-carousel-title translate-node" data-en="Marketing Internship — MINDENIOUS" data-ja="マーケティングインターンシップ — MINDENIOUS">Marketing Internship — MINDENIOUS</h3>
+                            <p class="cert-carousel-provider">MINDENIOUS</p>
+                        </div>
+                        <a href="Certificates/Marketing Intern.pdf" target="_blank" class="cert-carousel-btn">
+                            <span class="translate-node" data-en="View Achievement" data-ja="実績を表示">View Achievement</span>
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Custom visual drag tracker bar for certificates -->
+                <div class="scroll-tracker-container">
+                    <div class="scroll-tracker-bar" id="certsScrollTracker"></div>
+                </div>
+
+                <div class="slide-hint">
+                    <i class="fa-solid fa-arrow-right-left"></i>
+                    <span class="translate-node" data-en="Drag or swipe to explore achievements" data-ja="ドラッグまたはスワイプで実績を表示">Drag or swipe to explore achievements</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Contact Section (Redesigned Glassmorphism Showcase)
+       ========================================== -->
+    <section id="contact" class="contact">
+        <!-- Floating blurred gradient background glow -->
+        <div class="contact-bg-glow-1"></div>
+        <div class="contact-bg-glow-2"></div>
+        
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title translate-node" data-en="Contact Me" data-ja="お問い合わせ">Contact Me</h2>
+                <p class="section-subtitle translate-node" 
+                   data-en="I’m always open to discussing new projects, intelligent real-world systems, internships, or exciting collaborations." 
+                   data-ja="新しいプロジェクト、インテリジェントな実世界システム、インターンシップ、またはエキサイティングなコラボレーションについてのご相談を歓迎します。">
+                    I’m always open to discussing new projects, intelligent real-world systems, internships, or exciting collaborations.
+                </p>
+                <div class="header-accent-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                
+                <!-- Left: Professional Information & Documents -->
+                <div class="contact-info-panel reveal">
+
+
+                    <div class="contact-panel-details">
+                        <!-- Email Card -->
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-card-glow"></div>
+                            <div class="contact-item-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-item-content">
+                                <h4 class="translate-node" data-en="Email" data-ja="メールアドレス">Email</h4>
+                                <a href="mailto:sachinarulan10@gmail.com">sachinarulan10@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-card-glow"></div>
+                            <div class="contact-item-icon-wrapper"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-item-content">
+                                <h4 class="translate-node" data-en="Phone" data-ja="電話番号">Phone</h4>
+                                <a href="tel:+919344087320">+91-9344087320</a>
+                            </div>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div class="contact-item-card glass-card">
+                            <div class="contact-card-glow"></div>
+                            <div class="contact-item-icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-item-content">
+                                <h4 class="translate-node" data-en="Location" data-ja="所在地">Location</h4>
+                                <p class="translate-node" data-en="Manvadi, Karur, Tamil Nadu" data-ja="インド、タミル・ナードゥ州カルール、マンヴァディ">Manvadi, Karur, Tamil Nadu</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="contact-panel-socials">
+                        <a href="https://github.com/Sachin1-0" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sachinarulan10/" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:sachinarulan10@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+
+                </div>
+
+                <!-- Right: Glassmorphism Contact Form Card -->
+                <div class="contact-form-panel reveal">
+                    <form class="contact-form glass-card" id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <!-- Animated blurred gradient background in card -->
+                        <div class="form-card-bg-glow"></div>
+                        
+                        <!-- Name input -->
+                        <div class="form-group">
+                            <label for="form-name" class="form-label translate-node" data-en="Full Name" data-ja="お名前">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user input-icon"></i>
+                                <input type="text" id="form-name" class="form-input translate-node" placeholder="Sachin A" data-placeholder-en="Sachin A" data-placeholder-ja="サチン A" required>
+                            </div>
+                        </div>
+
+                        <!-- Email input -->
+                        <div class="form-group">
+                            <label for="form-email" class="form-label translate-node" data-en="Email Address" data-ja="メールアドレス">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope input-icon"></i>
+                                <input type="email" id="form-email" class="form-input translate-node" placeholder="sachinarulan10@gmail.com" data-placeholder-en="sachinarulan10@gmail.com" data-placeholder-ja="sachinarulan10@gmail.com" required>
+                            </div>
+                        </div>
+
+                        <!-- Subject input -->
+                        <div class="form-group">
+                            <label for="form-subject" class="form-label translate-node" data-en="Subject" data-ja="件名">Subject</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-hashtag input-icon"></i>
+                                <input type="text" id="form-subject" class="form-input translate-node" placeholder="Collaboration / Job Opportunity" data-placeholder-en="Collaboration / Job Opportunity" data-placeholder-ja="共同開発 / 採用の機会について" required>
+                            </div>
+                        </div>
+
+                        <!-- Message textarea -->
+                        <div class="form-group">
+                            <label for="form-message" class="form-label translate-node" data-en="Message" data-ja="メッセージ内容">Message</label>
+                            <div class="input-wrapper input-wrapper-textarea">
+                                <i class="fa-solid fa-comment-dots input-icon textarea-icon"></i>
+                                <textarea id="form-message" class="form-input form-textarea translate-node" placeholder="Hello Sachin, let's collaborate on..." data-placeholder-en="Hello Sachin, let's collaborate on..." data-placeholder-ja="サチンさん、こんにちは。一緒に開発しましょう..." required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Send Button -->
+                        <button type="submit" class="form-submit-btn">
+                            <span class="translate-node" data-en="Send Message" data-ja="メッセージを送信">Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       Footer
+       ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                &copy; 2026. <span class="translate-node" data-en="Designed & Developed with" data-ja="情熱を込めてデザイン・開発：">Designed & Developed with</span> 
+                <span class="footer-heart">&hearts;</span> 
+                <span class="translate-node" data-en="by Sachin A" data-ja="サチン A">by Sachin A</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Core Scripting Modules -->
+    <script src="script.js"></script>
+</body>
+</html>
